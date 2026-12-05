@@ -21,13 +21,15 @@ Revana Studio then appears in the Start menu under **Revana**. iPhone videos (HE
 ### Mac
 
 1. Unzip `Revana-Studio-mac-arm64.zip` and drag **Revana Studio** into **Applications**.
-2. The first time, the Mac says it can't check the developer. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to Revana Studio. This shows because the app isn't signed yet.
+2. Open it. The first time, the Mac asks if you're sure you want to open an app downloaded from the internet. Click **Open**.
+
+The Mac app is signed and checked by Apple (notarized).
 
 ## Tested
 
-Before each release, a robot installs the app on Mac and Windows and uses it the way a person would. It drags files in, edits, plays, makes captions from speech and exports an MP4, and the whole run is filmed. Version 0.216.3 passed all 30 checks on both, plus 1,648 automated tests.
+Before each release, a robot installs the app on Mac and Windows and uses it the way a person would. It drags files in, edits, plays, makes captions from speech and exports an MP4, and the whole run is filmed. Version 0.216.3 passed all 30 checks on Windows and 32 on Mac, plus 1,648 automated tests. The Mac run also made an AI picture and an AI video with a Revana key, and the signed Mac app passed all 30 checks again.
 
 ## Not yet
 
-- The apps aren't signed yet, which is why the warnings above appear.
+- The Windows app isn't signed yet, which is why Windows shows the warning above.
 - There are no automatic updates. Download a new version from Releases when one comes out.
